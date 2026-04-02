@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.doda-section-one {
+    width: 1512px;
+    height: 165px;
+
+
+
+}
+
+.ddyashil {
+    background: linear-gradient(314.89deg, #43A548 -88.09%, #52E259 142.78%);
+    width: 1536px;
+
+
+}
+
+.doda-glav {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 14px;
+    line-height: 139%;
+    letter-spacing: 0px;
+    text-align: justify;
+    color: white;
+    margin-left: 96px;
+
+
+}
+
+.doda-span {
+    color: black;
+}
+
+.doda-hh1 {
+    font-family: Roboto;
+    font-weight: 600;
+    font-style: Semibold;
+    font-size: 32px;
+    line-height: 110.00000000000001%;
+    letter-spacing: 0px;
+    color: white;
+    margin-top: 30px;
+    margin-left: 96px;
+
+
+}
+
+.doda-h11 {
+    font-family: Roboto;
+    font-weight: 600;
+    font-style: Semibold;
+    font-size: 32px;
+    line-height: 139%;
+    letter-spacing: 0px;
+    margin-left: 100px;
+
+}
+
+.doda-button {
+    width: 142px;
+    height: 46px;
+    gap: 10px;
+    border-radius: 1000px;
+    padding-top: 12px;
+    padding-right: 30px;
+    background-color: #43A548;
+    color: white;
+    padding-bottom: 12px;
+    padding-left: 30px;
+    margin-right: 101px;
+    border: none;
+    font-family: Roboto;
+    font-weight: 600;
+    font-style: Semibold;
+    font-size: 16px;
+    line-height: 139%;
+    letter-spacing: 0px;
+    text-align: justify;    
+}
+
+.doda-section-two {
+    display: flex;
+    justify-content: space-between;
+}
+
+.box1 {
+    width: 423px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    margin-left: 100px;
+}
+
+.box2 {
+    width: 423px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.box3 {
+    width: 423px;
+    border-radius: 10px;
+    background-color: #FFFFFF;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+.doda-pp {
+    font-family: Roboto;
+    font-weight: 600;
+    font-style: Semibold;
+    font-size: 20px;
+    line-height: 139%;
+    letter-spacing: 0px;
+    padding-left: 30px;
+    margin-top: 30px;
+}
+
+.doda-pp2 {
+    color: #43A548;
+    font-family: Roboto;
+    font-weight: 600;
+    font-style: Semibold;
+    font-size: 16px;
+    line-height: 139%;
+    letter-spacing: 0px;
+    text-align: right;
+    margin-right: 30px;
+    margin-top: 20px;
+    margin-bottom: 30px;
+
+}
+
+.doda-imgg {
+    width: 423px;
+    height: 140px;
+    border-radius: 5px 5px 0px 0px;
+
+}
+
+.doda-section-three {
+    display: flex;
+    gap: 20px;
+    margin-top: 60px;
+}
+
+.doda-section-four {
+    width: 1311px;
+    height: 442px;
+    top: 915px;
+    left: 100px;
+    border-radius: 40px;
+    padding: 60px;
+    background: linear-gradient(100.98deg, #43A548 -4.14%, #52E259 108.69%);
+    margin-left: 100px;
+    margin-top: 120px;
+    display: flex;
+
+}
+
+.doda-h12 {
+    width: 541px;
+    height: 90px;
+    font-family: Roboto;
+    font-weight: 600;
+    font-style: Semibold;
+    font-size: 32px;
+    line-height: 139%;
+    letter-spacing: 0px;
+    color: #F7F8F8;
+}
+
+.doda-pp12 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 20px;
+    line-height: 139%;
+    letter-spacing: 0px;
+    color: #F7F8F8;
+    width: 504px;
+    height: 56px;
+    margin-top: 20px;
+}
+
+.doda-pp13 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 139%;
+    letter-spacing: 0px;
+    color: #F7F8F8;
+}
+
+.doda-inp {
+    width: 574px;
+    height: 42px;
+    gap: 10px;
+    border-radius: 20px;
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 10px;
+    padding-left: 20px;
+    border: none;
+    margin-top: 8px;
+}
+
+.doda-section-four-right {
+    margin-left: 76px;
+}
+
+.doda-pp14 {
+    font-family: Roboto;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 12px;
+    line-height: 144%;
+    letter-spacing: 0px;
+    width: 374px;
+    height: 34px;
+    margin-top: 26px;
+}
+
+.doda-btn2 {
+    width: 180px;
+    height: 46px;
+    gap: 10px;
+    border-radius: 1000px;
+    padding-left: 49px;
+    background-color: #2C2B35;
+    font-family: Roboto;
+    font-weight: 600;
+    font-style: Semibold;
+    font-size: 16px;
+    line-height: 139%;
+    letter-spacing: 0px;
+    text-align: justify;
+    color: white;
+    border: none;
+    margin-top: 20px;
+}
+.doda-hg{
+    display: flex;
+    gap: 20px;
+}
