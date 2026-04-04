@@ -4,7 +4,7 @@ import './style.css';
 const Header = () => {
     return (
         <header className="site-header">
-            <div className="container">
+            <div className="container header2">
                 {/* Logo qismi */}
                 <div className="logo">
                     <div className="logo-icon">
@@ -21,10 +21,10 @@ const Header = () => {
                 <nav className="nav-menu">
                     <ul>
                         <li><a href="#">Как это работает</a></li>
-                        <li><a href="#">Инструкции</a></li>
-                        <li><a href="#">Продукты</a></li>
-                        <li><a href="#">База знаний</a></li>
-                        <li><a href="#">О нас</a></li>
+                        <li><a href="/doda">Инструкции</a></li>
+                        <li><a href="/maxsulot">Продукты</a></li>
+                        <li><a href="/baza">База знаний</a></li>
+                        <li><a href="/biz">О нас</a></li>
                     </ul>
                 </nav>
 
