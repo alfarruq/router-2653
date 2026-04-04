@@ -1,25 +1,30 @@
-*{
+* 
+
+
+{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-.container{
+.container {
     max-width: 1440px;
     margin: 0 auto;
 }
 
-.amir-sn1{
+.amir-sn1 {
     background: linear-gradient(314.89deg, #43A548 -88.09%, #52E259 142.78%);
 color: aliceblue;
 
 }
-.amir-sn1 p{
+
+.amir-sn1 p {
 padding-top: 35px;
 padding-bottom: 35px;
 font-family: 42px;
 }
-.amir-sn1 h2{
+
+.amir-sn1 h2 {
 font-family: Gilroy;
 font-weight: 600;
 font-style: Semibold;
@@ -33,7 +38,7 @@ font-size: 40px;
 }
 
 
-.div1{
+.div1 {
     width: 424px;
     height: 708px;
     border-radius: 20px;
@@ -45,10 +50,11 @@ box-shadow:  4px 6px 13px rgb(202, 197, 197) ;
 background-color: #FFFFFF;
 }
 
-.amir-sn2{
+.amir-sn2 {
     display: flex;
 }
-.div2{
+
+.div2 {
    width: 867px;
 height: 842px;
 background-color: #43A548;
@@ -57,7 +63,7 @@ gap: 32px;
 border-radius: 20px;
 padding: 40px;
 margin-left: 30px;
-box-shadow:  4px 6px 13px rgb(202, 197, 197) ;
+    box-shadow: 4px 6px 13px rgb(202, 197, 197);
 background-color: #FFFFFF;
 
 
@@ -65,7 +71,7 @@ background-color: #FFFFFF;
 
 
 
-.div2 h4{
+.div2 h4 {
 font-family: Gilroy;
 font-weight: 500;
 font-style: Medium;
@@ -76,7 +82,8 @@ letter-spacing: 0px;
 text-align: justify;
 
 }
-.div2 p{
+
+.div2 p {
     font-family: Gilroy;
 font-weight: 500;
 font-style: Medium;
@@ -113,7 +120,7 @@ padding-left: 40px;
 }
 
 
-.amir-h2{
+.amir-h2 {
     font-family: Gilroy;
 font-weight: 500;
 font-style: Medium;
@@ -136,7 +143,7 @@ padding-left: 40px;
 }
 
 
-.div1-2{
+.div1-2 {
     width: 424px;
 height: 348px;
 border-radius: 32px;
@@ -152,16 +159,16 @@ text-align: center;
 
 }
 
-.div1-2 p{
-    padding:17px;
+.div1-2 p {
+    padding: 17px;
 }
 
-.div1-2 button{
+.div1-2 button {
     width: 212px;
 height: 46px;
 gap: 10px;
 background: #43A548;
-margin-top: 20px`;
+margin-top: 20px;
 opacity: 1;
 border-radius: 1000px;
 padding-top: 12px;
